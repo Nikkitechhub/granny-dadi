@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Granny Multiplayer Horror</title>
+  <link rel="stylesheet" href="style.css">
+
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+      "socket.io-client": "https://cdn.socket.io/4.8.1/socket.io.esm.min.js"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <h1>GRANNY HORROR ESCAPE</h1>
+
+  <div id="lobby">
+    <h2>Multiplayer Lobby</h2>
+    <button id="createRoom">Create Room</button>
+
+    <input id="roomCode" placeholder="Enter Room Code">
+    <button id="joinRoom">Join Room</button>
+
+    <p id="status">Connect to play</p>
+  </div>
+
+  <div id="game">
+    <div class="hud">
+      <span id="players">Players: 1</span>
+      <span id="mission">Find a way to escape!</span>
+    </div>
+
+    <div id="game-container"></div>
+
+    <div class="controls">
+      W A S D = Move | Mouse = Look
+    </div>
+  </div>
+
+  <script type="module" src="script.js"></script>
+</body>
+</html>
